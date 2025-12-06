@@ -1,0 +1,18 @@
+2025-12-06T18:35:25.046+0800	INFO	WebSocket管理器已启动
+2025-12-06T18:35:25.047+0800	INFO	HTTP服务器启动在 :9090
+2025-12-06T18:35:27.409+0800	INFO	升级协议ua:[Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36]referer:[]
+2025-12-06T18:35:27.410+0800	INFO	新客户端连接: 用户1, 地址: ::1
+2025-12-06T18:35:46.895+0800	INFO	升级协议ua:[Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36]referer:[]
+2025-12-06T18:35:46.896+0800	INFO	新客户端连接: 用户1, 地址: ::1
+2025-12-06T18:35:59.186+0800	INFO	升级协议ua:[Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15]referer:[]
+2025-12-06T18:35:59.187+0800	INFO	新客户端连接: 用户1, 地址: ::1
+2025-12-06T18:36:01.601+0800	INFO	升级协议ua:[Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15]referer:[]
+2025-12-06T18:36:01.602+0800	INFO	新客户端连接: 用户1, 地址: ::1
+2025-12-06T18:39:50.883+0800	INFO	升级协议ua:[Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36]referer:[]
+2025-12-06T18:39:50.884+0800	INFO	新客户端连接: 用户1, 地址: ::1
+2025-12-06T18:39:53.474+0800	INFO	升级协议ua:[Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36]referer:[]
+2025-12-06T18:39:53.475+0800	INFO	新客户端连接: 用户1, 地址: ::1
+2025-12-06T18:40:00.221+0800	INFO	升级协议ua:[Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15]referer:[]
+2025-12-06T18:40:00.221+0800	INFO	新客户端连接: 用户1, 地址: ::1
+2025-12-06T18:41:17.435+0800	INFO	收到信号: interrupt，开始优雅关闭
+2025-12-06T18:41:17.436+0800	INFO	服务已关闭

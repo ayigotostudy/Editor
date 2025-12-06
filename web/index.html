@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>多人图形编辑器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>多人图形编辑器</h1>
+            <div class="controls">
+                <input type="text" id="username" placeholder="输入用户名" value="用户1">
+                <button id="connectBtn">连接</button>
+                <button id="disconnectBtn" disabled>断开</button>
+                <span id="status" class="status disconnected">未连接</span>
+            </div>
+        </header>
+
+        <div class="toolbar">
+            <div class="tool-group">
+                <label>工具类型：</label>
+                <select id="toolType">
+                    <option value="pen">画笔</option>
+                    <option value="rectangle">长方形</option>
+                    <option value="square">正方形</option>
+                    <option value="select">选择工具</option>
+                </select>
+            </div>
+            <div class="tool-group">
+                <label>颜色：</label>
+                <input type="color" id="colorPicker" value="#000000">
+            </div>
+            <div class="tool-group">
+                <label>宽度：</label>
+                <input type="range" id="widthSlider" min="1" max="50" value="5">
+                <span id="widthValue">5</span>
+            </div>
+            <div class="tool-group">
+                <label>长度：</label>
+                <input type="range" id="lengthSlider" min="1" max="200" value="100">
+                <span id="lengthValue">100</span>
+            </div>
+            <div class="tool-group">
+                <label>页面ID：</label>
+                <input type="number" id="pageId" value="1" min="1">
+            </div>
+            <button id="clearBtn">清空画布</button>
+            <button id="deleteBtn" style="display:none;">删除选中</button>
+        </div>
+        
+        <div id="propertyPanel" class="property-panel" style="display:none;">
+            <h3>图元属性</h3>
+            <div class="property-item">
+                <label>X:</label>
+                <input type="number" id="propX" step="1">
+            </div>
+            <div class="property-item">
+                <label>Y:</label>
+                <input type="number" id="propY" step="1">
+            </div>
+            <div class="property-item">
+                <label>宽度:</label>
+                <input type="number" id="propWidth" step="1" min="1">
+            </div>
+            <div class="property-item">
+                <label>高度:</label>
+                <input type="number" id="propHeight" step="1" min="1">
+            </div>
+            <div class="property-item">
+                <label>颜色:</label>
+                <input type="color" id="propColor">
+            </div>
+            <button id="updateBtn">更新属性</button>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="canvas"></canvas>
+        </div>
+
+        <div class="info-panel">
+            <div class="info-item">
+                <span>在线用户：</span>
+                <span id="userCount">0</span>
+            </div>
+            <div class="info-item">
+                <span>版本号：</span>
+                <span id="version">0</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+

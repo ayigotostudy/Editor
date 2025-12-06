@@ -7,6 +7,15 @@ import (
 )
 
 type Config struct {
+	MySQL MySQL `yaml:"mysql"`
+}
+
+type MySQL struct {
+	Host   string `yaml:"host"`
+	Port   string `yaml:"port"`
+	Pwd    string `yaml:"pwd"`
+	DbName string `yaml:"dbname"`
+	User   string `yaml:"user"`
 }
 
 var config Config
@@ -25,4 +34,8 @@ func Init() {
 	if err = viper.Unmarshal(&config); err!= nil {
 		panic(err)
 	}
+}
+
+func GetMySQLConfig() MySQL {
+	return config.MySQL
 }
